@@ -308,6 +308,16 @@
   body.template-page-headstrong-parents .announcement-bar,
   body.template-page-headstrong-parents .footer{display:none!important}
   body.template-page-headstrong-parents main{padding:0!important}
+
+  /* === Shopify theme guard ===
+     Some themes set html{font-size:62.5%} (10px root) and force a heading font.
+     Reassert our baseline so type renders at the intended size & font on-store.
+     This <style> only loads on this page, so it's safe. */
+  html{font-size:16px!important}
+  body{font-family:'Inter',-apple-system,sans-serif!important}
+  h1,h2,h3,h4,.hero h1{font-family:'Bricolage Grotesque',sans-serif!important}
+  .serif,.pullquote,.founder-copy .pullq,.belief h2 em{font-family:'Fraunces',serif!important}
+  .btn,.pcard .now,.tl-item .when,.step .num,.rev-score .big,.offer .now{font-family:'Bricolage Grotesque',sans-serif!important}
 </style>
 </head>
 <body>
